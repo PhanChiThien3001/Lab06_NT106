@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EB4537F7-575C-45C4-B295-6D8EDFB1AC3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventory.Contracts", "src\Inventory.Contracts\Inventory.Contracts.csproj", "{E905CE60-B898-4611-A840-2345585863FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventory.Server", "src\Inventory.Server\Inventory.Server.csproj", "{BF0B90B3-38DA-482D-978F-8A3DCB31AC75}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E905CE60-B898-4611-A840-2345585863FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E905CE60-B898-4611-A840-2345585863FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E905CE60-B898-4611-A840-2345585863FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E905CE60-B898-4611-A840-2345585863FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF0B90B3-38DA-482D-978F-8A3DCB31AC75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF0B90B3-38DA-482D-978F-8A3DCB31AC75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF0B90B3-38DA-482D-978F-8A3DCB31AC75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF0B90B3-38DA-482D-978F-8A3DCB31AC75}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E905CE60-B898-4611-A840-2345585863FC} = {EB4537F7-575C-45C4-B295-6D8EDFB1AC3E}
+		{BF0B90B3-38DA-482D-978F-8A3DCB31AC75} = {EB4537F7-575C-45C4-B295-6D8EDFB1AC3E}
+	EndGlobalSection
+EndGlobal
