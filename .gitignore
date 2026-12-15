@@ -1,6 +1,16 @@
-bin/
-obj/
+# .NET build output
+**/bin/
+**/obj/
 .vs/
+*.user
+*.suo
+
+# Local runtime data
+logs/
 *.db
-*.db-wal
 *.db-shm
+*.db-wal
+
+# Local secrets/config overrides
+appsettings.Local.json
+.env
